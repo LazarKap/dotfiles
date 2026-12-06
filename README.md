@@ -7,7 +7,7 @@ Ghostty · tmux · Neovim (LazyVim) · Karabiner
 | Ghostty | `.config/ghostty/config` — Catppuccin Mocha, DejaVu Sans Mono, Option = Meta |
 | tmux | `.config/tmux/tmux.conf` — prefix `Ctrl-d`, splits `v`/`h`, panes `Alt-hjkl`, colours follow Ghostty |
 | Neovim | `.config/nvim` — LazyVim + oil.nvim |
-| Karabiner | `.config/karabiner` — Caps Lock: Control held, Escape tapped |
+| Karabiner | `.config/karabiner` — Caps Lock: Control held, Escape tapped (250 ms tap window) |
 | Cheat sheets | `cheat/tmux.md`, `cheat/ghostty.md`, `cheat/nvim.md` |
 
 ## Install
@@ -25,6 +25,11 @@ ln -s ~/dotfiles/.config/karabiner ~/.config/karabiner  # symlink the dir, not t
 
 nvim   # let LazyVim install plugins
 ```
+
+Karabiner does nothing until both approvals are granted: the driver extension under
+System Settings → Privacy & Security (scroll to the bottom), then Input Monitoring for
+Karabiner-Elements and its helpers. Launch the app once after that — the remapping runs in
+`Karabiner-Core-Service`, so the GUI can be closed but the service has to have started.
 
 Edit the files in `~/dotfiles`, commit, push. The symlinks mean the live config is the repo.
 
