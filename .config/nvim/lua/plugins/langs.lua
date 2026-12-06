@@ -8,6 +8,7 @@ return {
         "pyright",         -- Python
         "ts_ls",           -- TypeScript/JavaScript
         "intelephense",    -- PHP
+        "svelte",          -- Svelte
       },
     },
   },
@@ -22,6 +23,7 @@ return {
         "pyright", 
         "typescript-language-server",
         "intelephense",
+        "svelte-language-server",
       })
     end,
   },
@@ -112,6 +114,9 @@ return {
           },
         },
 
+        -- Svelte LSP
+        svelte = {},
+
         -- PHP LSP
         intelephense = {
           -- Root on composer.json only: in a monorepo, .git resolves to the repo
@@ -161,6 +166,7 @@ return {
         "typescript",
         "javascript",
         "tsx",
+        "svelte",
         "php",
         "phpdoc",
       })
