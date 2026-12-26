@@ -9,3 +9,11 @@ keybind = opt+l=esc:l
 theme = catppuccin mocha
 font-family = DejaVu Sans Mono Bold
 font-feature = -calt
+
+# match nvim's tokyonight-moon base so shell and nvim read the same
+background = 222436
+background-opacity = 0.9
+background-opacity-cells = true
+background-blur = 20
+
+
